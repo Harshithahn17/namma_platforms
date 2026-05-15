@@ -1,0 +1,6 @@
+{
+  "name": "Namma-Platform-Android",
+  "description": "A native Android Kannada-first railway assistant. High-contrast UI, 10-digit login, voice search (Kannada), and spoken Kannada announcements for train arrival and coach layout details.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["Android", "Kotlin", "Jetpack Compose", "Text-to-Speech", "Speech Recognition"]
+}
